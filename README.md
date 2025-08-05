@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-# Video-uploader-app
-=======
+
 # ai_video_uploader
 
 A new Flutter project.
